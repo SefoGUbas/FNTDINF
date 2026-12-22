@@ -395,6 +395,50 @@
         ],
         "Description": "The polished replacement Freddy, designed with a friendlier look for the newer restaurant."
     },
+    "Admin Toy Freddy": {
+        "Type": "Convert",
+        "Image": "rbxassetid://128136704142951",
+        "Rarity": "Apex",
+        "PlacePrice": 50000,
+        "Max": 1,
+        "Offset": 0.3,
+        "Passive": {
+            "Name": "Admin Override",
+            "Description": "Converts one non-boss enemy at a time into an allied unit. Converted enemies retain their current health. Bosses and special enemies cannot be converted."
+        },
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 22,
+                "Damage": 0,
+                "Cooldown": 12
+            },
+            {
+                "Price": 55000,
+                "Range": 25,
+                "Damage": 0,
+                "Cooldown": 11
+            },
+            {
+                "Price": 65000,
+                "Range": 28,
+                "Damage": 0,
+                "Cooldown": 10
+            },
+            {
+                "Price": 75000,
+                "Range": 32,
+                "Damage": 0,
+                "Cooldown": 9
+            }
+        ],
+        "Description": "An administrator's Toy Freddy equipped with override privileges, capable of turning enemy units into allies."
+    },
     "Toy Bonnie": {
         "Type": "Dual",
         "Image": "rbxassetid://16780983603",
