@@ -396,7 +396,7 @@
         "Description": "The polished replacement Freddy, designed with a friendlier look for the newer restaurant."
     },
     "Admin Toy Freddy": {
-        "Type": "Convert",
+        "Type": "Splash",
         "Image": "rbxassetid://128136704142951",
         "Rarity": "Apex",
         "PlacePrice": 50000,
